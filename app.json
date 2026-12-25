@@ -1,0 +1,94 @@
+{
+  "name": "PDF Tools Bot",
+  "description": "Telegram bot for PDF merge, split, compress, convert, password and watermark tools.",
+  "repository": "https://github.com/your-username/pdf-tools-bot",
+  "logo": "https://iili.io/KuCBoV2.jpg",
+  "keywords": [
+    "python",
+    "telegram",
+    "pdf",
+    "pyrogram"
+  ],
+  "stack": "container",
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "env": {
+    "API_ID": {
+      "description": "my.telegram.org se liya gaya API ID",
+      "value": "23456789"
+    },
+    "API_HASH": {
+      "description": "my.telegram.org se liya gaya API Hash",
+      "value": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6"
+    },
+    "BOT_TOKEN": {
+      "description": "@BotFather se liya gaya bot token",
+      "value": "6253142897:AAFakeToken_ExampleOnly1234567890abc"
+    },
+    "OWNER": {
+      "description": "Tumhari Telegram user ID (owner commands ke liye)",
+      "value": "7840239156"
+    },
+    "CREDIT": {
+      "description": "Caption me dikhne wala credit naam",
+      "value": "『 𝐀𝐙𝐀𝐑 』",
+      "required": false
+    },
+    "SUPPORT": {
+      "description": "Support channel/bot ka username",
+      "value": "@AzarToYou",
+      "required": false
+    },
+    "DUMP_CHANNEL": {
+      "description": "Processed files ki copy jahan jayegi (channel ID, -100 se shuru)",
+      "value": "-1001958473620",
+      "required": false
+    },
+    "USER_DB_CHANNEL": {
+      "description": "Naye user ka log jahan jayega (channel ID)",
+      "value": "-1001958473621",
+      "required": false
+    },
+    "FORCE_SUB_CHANNEL": {
+      "description": "Join karna zaroori channel(s), space se alag",
+      "required": false
+    },
+    "DATABASE_URL": {
+      "description": "MongoDB connection string (stats/broadcast ke liye)",
+      "value": "mongodb+srv://username:password@cluster0.abcde.mongodb.net/?retryWrites=true&w=majority",
+      "required": false
+    },
+    "DB_NAME": {
+      "description": "MongoDB database ka naam",
+      "value": "pdfbot",
+      "required": false
+    },
+    "ILOVEPDF_PUBLIC_KEY": {
+      "description": "iLovePDF public key (Word→PDF ke liye, optional)",
+      "required": false
+    },
+    "ILOVEPDF_SECRET_KEY": {
+      "description": "iLovePDF secret key (Word→PDF ke liye, optional)",
+      "required": false
+    },
+    "MAX_FILE_SIZE_MB": {
+      "description": "Max allowed file size (MB)",
+      "value": "200",
+      "required": false
+    },
+    "TASK_COOLDOWN_SECONDS": {
+      "description": "Ek task ke baad agla task shuru karne me wait (second)",
+      "value": "60",
+      "required": false
+    },
+    "PDF_WORKERS": {
+      "description": "Ek saath kitne PDF task chal sakte hai",
+      "value": "2",
+      "required": false
+    }
+  }
+}

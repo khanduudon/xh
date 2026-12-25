@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: pdf-tools-bot
+    env: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER
+        sync: false
+      - key: CREDIT
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DUMP_CHANNEL
+        sync: false
+      - key: USER_DB_CHANNEL
+        sync: false
+      - key: FORCE_SUB_CHANNEL
+        sync: false

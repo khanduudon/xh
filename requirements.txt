@@ -1,0 +1,11 @@
+pyroblack==2.7.2
+TgCrypto==1.2.5
+pypdf
+PyMuPDF==1.26.7
+pdf2docx==0.5.13
+pillow
+reportlab
+motor
+python-dotenv
+requests
+pycryptodome
